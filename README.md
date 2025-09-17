@@ -5,7 +5,7 @@ This is a simple Node.js application that provides a health check API using Expr
 
 ## Project Structure
 ```
-my-node-app
+knowBetter
 ├── src
 │   ├── app.js
 │   ├── routes
@@ -21,7 +21,7 @@ my-node-app
 1. **Clone the repository**
    ```
    git clone <repository-url>
-   cd my-node-app
+   cd knowBetter
    ```
 
 2. **Install dependencies**
